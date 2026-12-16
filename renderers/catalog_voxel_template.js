@@ -193,12 +193,14 @@
       base.add(mesh);
       detail.push({
         object: blades(THREE, 8, 0.36, 0.32, grass, 1.0),
+        weightBps: 2000,
         maxDistanceChunks: 2,
         cullFaces: 8,
         variation: "cell",
       });
       detail.push({
         object: blades(THREE, 3, 0.24, 0.24, grass, 1.0),
+        weightBps: 2000,
         maxDistanceChunks: 4,
         cullFaces: 8,
         variation: "cell",
