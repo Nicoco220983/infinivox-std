@@ -1,0 +1,20 @@
+{
+  "display": {
+    "color": "#d7b45a",
+    "label": "Wheat"
+  },
+  "drops": [
+    {
+      "count": 2,
+      "from": "std:wheat@0.1.0",
+      "kind": "voxel"
+    }
+  ],
+  "format": 1,
+  "ground_prefab": "std:ground_item@0.1.0",
+  "kind": "item",
+  "max_stack": 64,
+  "name": "wheat_grain",
+  "namespace": "std",
+  "version": "0.1.0"
+}

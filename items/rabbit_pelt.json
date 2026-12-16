@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "kind": "item",
+  "namespace": "std",
+  "name": "rabbit_pelt",
+  "version": "0.1.0",
+  "display": { "label": "Rabbit Pelt", "color": "#c9b8a1" },
+  "max_stack": 16,
+  "ground_prefab": "std:ground_item@0.1.0",
+  "drops": [
+    { "from": "std:rabbit@0.1.0", "kind": "prefab", "count": 1 }
+  ]
+}

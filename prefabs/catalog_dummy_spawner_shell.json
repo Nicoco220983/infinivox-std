@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "kind": "prefab",
+  "name": "catalog_dummy_spawner_shell",
+  "namespace": "std",
+  "traits": [],
+  "version": "0.1.0"
+}

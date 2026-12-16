@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "kind": "prefab",
+  "name": "ground_item",
+  "namespace": "std",
+  "traits": [
+    {
+      "fields": {},
+      "schema": "core:transform@1.0.0"
+    }
+  ],
+  "version": "0.1.0"
+}

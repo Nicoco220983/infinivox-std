@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "kind": "ai-task",
+  "namespace": "std",
+  "name": "passive_task",
+  "version": "0.1.0",
+  "steps": [
+    { "step": "std:wait_step@0.1.0", "on_end": "repeat" }
+  ],
+  "on_fail": "restart"
+}

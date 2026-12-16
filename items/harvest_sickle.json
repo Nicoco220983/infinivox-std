@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "kind": "item",
+  "namespace": "std",
+  "name": "harvest_sickle",
+  "version": "0.1.0",
+  "display": { "label": "Harvest Sickle", "color": "#b9c2c9" },
+  "max_stack": 1,
+  "equip": {
+    "mount": "edge",
+    "modifiers": { "damage": 6 }
+  }
+}

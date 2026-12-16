@@ -1,0 +1,115 @@
+{
+  "body": {
+    "eye_mm": [0, 900, 0],
+    "view": { "pivot_mm": [0, 1100, -200], "distance_mm": 6000 },
+    "reach_mm": [0, 1100, 400],
+    "mounts": [
+      { "tag": "guard", "attachment": "back" },
+      { "tag": "edge", "attachment": "jaw" }
+    ]
+  },
+  "caps": {
+    "acceleration": 45,
+    "can_jump": true,
+    "jump_impulse": 7,
+    "mass": 90,
+    "max_speed": 7,
+    "step_height": {
+      "den": 2,
+      "num": 1
+    },
+    "turn_speed": 12
+  },
+  "format": 1,
+  "kind": "prefab",
+  "name": "dawn_strider",
+  "namespace": "std",
+  "traits": [
+    {
+      "fields": {},
+      "schema": "core:transform@1.0.0"
+    },
+    {
+      "fields": {
+        "gravity_scale": 1,
+        "mode": "dynamic"
+      },
+      "schema": "core:rigid_body@1.0.0"
+    },
+    {
+      "fields": {
+        "layer": 1,
+        "sensor": false,
+        "shape": {
+          "half_extents": [
+            {
+              "den": 10,
+              "num": 4
+            },
+            {
+              "den": 100,
+              "num": 55
+            },
+            {
+              "den": 10,
+              "num": 7
+            }
+          ],
+          "kind": "box"
+        }
+      },
+      "schema": "core:collider@1.0.0"
+    },
+    {
+      "fields": {},
+      "schema": "core:controller@1.0.0"
+    },
+    {
+      "fields": {
+        "current": 110,
+        "max": 110,
+        "regen_per_second": 0
+      },
+      "schema": "core:health@1.0.0"
+    },
+    {
+      "fields": {
+        "cooldown_ticks": 12,
+        "damage": 8,
+        "delivery": "melee",
+        "range": 2,
+        "target": "hostile",
+        "windup_ticks": 4
+      },
+      "schema": "core:attack@1.0.0"
+    },
+    {
+      "fields": {
+        "mode": "walk"
+      },
+      "schema": "core:movement@1.0.0"
+    },
+    {
+      "fields": {
+        "faction": "players",
+        "team": "players"
+      },
+      "schema": "core:team@1.0.0"
+    },
+    {
+      "fields": {
+        "text": "Dawn Strider"
+      },
+      "schema": "core:name@1.0.0"
+    },
+    {
+      "fields": {},
+      "schema": "core:inventory@1.0.0"
+    },
+    {
+      "fields": {},
+      "schema": "core:equipment@1.0.0"
+    }
+  ],
+  "version": "0.1.0"
+}

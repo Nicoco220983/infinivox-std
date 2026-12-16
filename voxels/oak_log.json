@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "hooks": [],
+  "kind": "voxel",
+  "mesh": {
+    "anchor": [
+      0,
+      0,
+      0
+    ],
+    "block": {
+      "alpha": false,
+      "color": "#6b4f2a",
+      "shape": "cube"
+    },
+    "footprint": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "format": 1,
+    "kind": "mesh",
+    "lane": "grid",
+    "name": "oak_log",
+    "namespace": "std",
+    "occludes": 63,
+    "part_count": 1,
+    "rotation_count": 1,
+    "rotations": "none",
+    "version": "0.1.0"
+  },
+  "name": "oak_log",
+  "namespace": "std",
+  "renderer": {
+    "hash": "sha256:625ac82eb9843681468753e3687dae19edcfcc56038ff74761bed8106aeccbd1",
+    "ref": "std:oak_voxel_renderer@0.1.0"
+  },
+  "schema": {
+    "flags": {
+      "lane": "grid"
+    },
+    "format": 1,
+    "kind": "voxel-schema",
+    "name": "oak_log",
+    "namespace": "std",
+    "props": {
+      "hardness": {
+        "den": 1,
+        "num": 2
+      },
+      "light": 0,
+      "solid": true
+    },
+    "state_domain": 0,
+    "surface": "solid",
+    "version": "0.1.0"
+  },
+  "version": "0.1.0"
+}

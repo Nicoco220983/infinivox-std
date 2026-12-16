@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "kind": "ai-profile",
+  "namespace": "std",
+  "name": "dummy_ai",
+  "version": "0.1.0",
+  "goals": []
+}

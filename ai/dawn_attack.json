@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "kind": "ai-act",
+  "namespace": "std",
+  "name": "dawn_attack",
+  "version": "0.1.0",
+  "effect": {
+    "kind": "attack"
+  },
+  "pose": "attack"
+}

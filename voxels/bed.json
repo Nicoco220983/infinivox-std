@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "hooks": [],
+  "kind": "voxel",
+  "mesh": {
+    "anchor": [
+      0,
+      0,
+      0
+    ],
+    "block": {
+      "alpha": false,
+      "color": "#8f4f2a",
+      "shape": "cube"
+    },
+    "footprint": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        1
+      ]
+    ],
+    "format": 1,
+    "kind": "mesh",
+    "lane": "entity",
+    "name": "bed",
+    "namespace": "std",
+    "occludes": 63,
+    "part_count": 8,
+    "renderer": "sha256:b2426e1d728c3aa48d1d0b8592695d5972e201c7fd63aa15585e6a1221de7fd1",
+    "rotation_count": 4,
+    "rotations": "yaw4",
+    "version": "0.1.0"
+  },
+  "name": "bed",
+  "namespace": "std",
+  "occupancy": {
+    "kind": "entity_voxel",
+    "prefab": "std:bed_shell@0.1.0",
+    "solid": true
+  },
+  "schema": {
+    "flags": {
+      "lane": "entity"
+    },
+    "format": 1,
+    "kind": "voxel-schema",
+    "name": "bed",
+    "namespace": "std",
+    "props": {
+      "hardness": {
+        "den": 1,
+        "num": 2
+      },
+      "light": 0,
+      "solid": true
+    },
+    "state_domain": 0,
+    "surface": "solid",
+    "version": "0.1.0"
+  },
+  "version": "0.1.0"
+}

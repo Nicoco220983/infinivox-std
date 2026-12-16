@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "kind": "voxel",
+  "namespace": "std",
+  "name": "rabbit_spawner",
+  "version": "0.1.0",
+  "schema": {
+    "format": 1,
+    "kind": "voxel-schema",
+    "namespace": "std",
+    "name": "rabbit_spawner",
+    "version": "0.1.0",
+    "state_domain": 0,
+    "surface": "none",
+    "props": { "hardness": { "num": 1, "den": 1 }, "light": 0, "solid": false },
+    "flags": { "lane": "entity" }
+  },
+  "mesh": {
+    "format": 1,
+    "kind": "mesh",
+    "namespace": "std",
+    "name": "rabbit_spawner",
+    "version": "0.1.0",
+    "lane": "entity",
+    "renderer": "sha256:31c5ba2acecc21cca997ea42014aa33864783034ea8b87af611b3f1f7d54e498",
+    "occludes": 0,
+    "block": { "shape": "cube", "color": "#8f7f5f", "alpha": false },
+    "footprint": [[0, 0, 0]],
+    "anchor": [0, 0, 0],
+    "rotations": "none",
+    "part_count": 1,
+    "rotation_count": 1
+  },
+  "occupancy": {
+    "kind": "entity_voxel",
+    "prefab": "std:rabbit_spawner_shell@0.1.0",
+    "solid": false
+  },
+  "spawner": {
+    "prefab": "std:rabbit@0.1.0",
+    "lifetime": "chunk_scoped",
+    "radius": 2,
+    "max_alive": 2,
+    "attempts": 1,
+    "max_spawns": 2,
+    "respawn_period": 0,
+    "phase_gate": "none",
+    "event_gate": "none"
+  },
+  "hooks": []
+}

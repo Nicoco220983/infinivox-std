@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "kind": "field",
+  "namespace": "std",
+  "name": "moisture",
+  "version": "0.1.0",
+  "range": { "min": { "num": 0, "den": 1 }, "max": { "num": 1, "den": 1 } },
+  "expr": {
+    "op": "blend",
+    "sources": [
+      {
+        "weight": { "num": 3, "den": 5 },
+        "node": {
+          "op": "value",
+          "scale": { "num": 1, "den": 32 },
+          "domain": "moisture_low"
+        }
+      },
+      {
+        "weight": { "num": 2, "den": 5 },
+        "node": {
+          "op": "fbm",
+          "base": "value",
+          "scale": { "num": 1, "den": 12 },
+          "octaves": 2,
+          "lacunarity": { "num": 2, "den": 1 },
+          "gain": { "num": 1, "den": 2 },
+          "domain": "moisture_detail"
+        }
+      }
+    ]
+  }
+}

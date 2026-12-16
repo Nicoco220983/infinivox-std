@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "kind": "ai-act",
+  "namespace": "std",
+  "name": "dawn_walk",
+  "version": "0.1.0",
+  "effect": {
+    "kind": "locomotion",
+    "speed_scale": {
+      "num": 1,
+      "den": 2
+    }
+  },
+  "pose": "walk"
+}

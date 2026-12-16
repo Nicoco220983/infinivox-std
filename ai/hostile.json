@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "kind": "ai-goal",
+  "namespace": "std",
+  "name": "hostile",
+  "version": "0.1.0",
+  "task": "std:hostile_task@0.1.0",
+  "priority": 100,
+  "interrupt": "at_step_end",
+  "guards": [
+    {
+      "kind": "has_target"
+    }
+  ],
+  "min_commit_ticks": 10,
+  "switch_margin": 10
+}

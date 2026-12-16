@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "kind": "region",
+  "namespace": "std",
+  "name": "freshwater",
+  "version": "0.1.0",
+  "tags": ["std:taxonomy:aquatic"],
+  "select": [
+    { "field": "elevation", "max": { "num": 0, "den": 1 } }
+  ],
+  "extent": { "top": "sea_level", "depth_voxels": 4 },
+  "fill": {
+    "solid": "std:stone@0.1.0",
+    "surface": "std:stone@0.1.0",
+    "water": "std:water@0.1.0"
+  }
+}

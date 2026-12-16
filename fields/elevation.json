@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "kind": "field",
+  "namespace": "std",
+  "name": "elevation",
+  "version": "0.1.0",
+  "range": { "min": { "num": -1, "den": 1 }, "max": { "num": 1, "den": 1 } },
+  "expr": {
+    "op": "map",
+    "input": {
+      "op": "blend",
+      "sources": [
+        {
+          "weight": { "num": 4, "den": 5 },
+          "node": {
+            "op": "fbm",
+            "base": "gradient",
+            "scale": { "num": 1, "den": 64 },
+            "octaves": 3,
+            "lacunarity": { "num": 2, "den": 1 },
+            "gain": { "num": 1, "den": 2 },
+            "domain": "continent"
+          }
+        },
+        {
+          "weight": { "num": 1, "den": 5 },
+          "node": {
+            "op": "ridged",
+            "base": "gradient",
+            "scale": { "num": 1, "den": 16 },
+            "octaves": 3,
+            "lacunarity": { "num": 2, "den": 1 },
+            "gain": { "num": 1, "den": 2 },
+            "domain": "detail"
+          }
+        }
+      ]
+    },
+    "min": { "num": -1, "den": 1 },
+    "max": { "num": 1, "den": 1 }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "kind": "prefab",
+  "namespace": "std",
+  "name": "wolf",
+  "version": "0.1.0",
+  "traits": [
+    {
+      "schema": "core:ai@1.0.0",
+      "fields": { "act": 0 }
+    }
+  ],
+  "ai_profile": "std:passive_profile@0.1.0"
+}

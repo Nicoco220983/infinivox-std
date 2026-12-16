@@ -1,0 +1,20 @@
+{
+  "display": {
+    "color": "#8d8171",
+    "label": "Wolf pelt"
+  },
+  "drops": [
+    {
+      "count": 1,
+      "from": "std:wolf@0.1.0",
+      "kind": "prefab"
+    }
+  ],
+  "format": 1,
+  "ground_prefab": "std:ground_item@0.1.0",
+  "kind": "item",
+  "max_stack": 16,
+  "name": "wolf_pelt",
+  "namespace": "std",
+  "version": "0.1.0"
+}

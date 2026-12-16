@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "kind": "ai-goal",
+  "namespace": "std",
+  "name": "dawn_wander",
+  "version": "0.1.0",
+  "task": "std:dawn_patrol_task@0.1.0",
+  "priority": 10,
+  "interrupt": "at_step_end"
+}

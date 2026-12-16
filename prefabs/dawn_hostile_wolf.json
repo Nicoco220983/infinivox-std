@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "kind": "prefab",
+  "namespace": "std",
+  "name": "dawn_hostile_wolf",
+  "version": "0.1.0",
+  "renderer": {
+    "hash": "sha256:6afaabae9419bbf8bc86c0e1e377501ed2a7bbce66a7e5ac66bb1e3351728d6d",
+    "ref": "std:wolf_renderer@0.1.0"
+  },
+  "ai_profile": "std:dawn_wolf_ai@0.1.0",
+  "caps": {
+    "mass": 40,
+    "max_speed": 6,
+    "acceleration": 40,
+    "turn_speed": 10,
+    "jump_impulse": 4,
+    "step_height": {
+      "num": 1,
+      "den": 2
+    },
+    "can_jump": true
+  },
+  "traits": [
+    {
+      "schema": "core:transform@1.0.0",
+      "fields": {}
+    },
+    {
+      "schema": "core:rigid_body@1.0.0",
+      "fields": {
+        "mode": "dynamic",
+        "gravity_scale": 1
+      }
+    },
+    {
+      "schema": "core:collider@1.0.0",
+      "fields": {
+        "shape": {
+          "kind": "box",
+          "half_extents": [
+            {
+              "num": 2,
+              "den": 5
+            },
+            {
+              "num": 3,
+              "den": 5
+            },
+            {
+              "num": 2,
+              "den": 5
+            }
+          ]
+        },
+        "layer": 1,
+        "sensor": false
+      }
+    },
+    {
+      "schema": "core:health@1.0.0",
+      "fields": {
+        "current": 45,
+        "max": 45,
+        "regen_per_second": 0
+      }
+    },
+    {
+      "schema": "core:attack@1.0.0",
+      "fields": {
+        "delivery": "melee",
+        "damage": 8,
+        "range": {
+          "num": 3,
+          "den": 2
+        },
+        "cooldown_ticks": 20,
+        "windup_ticks": 4,
+        "target": "hostile"
+      }
+    },
+    {
+      "schema": "core:ai@1.0.0",
+      "fields": {
+        "act": 0
+      }
+    },
+    {
+      "schema": "core:movement@1.0.0",
+      "fields": {
+        "mode": "walk"
+      }
+    },
+    {
+      "schema": "core:team@1.0.0",
+      "fields": {
+        "team": "monsters",
+        "faction": "monsters"
+      }
+    },
+    {
+      "schema": "core:name@1.0.0",
+      "fields": {
+        "text": "Wolf"
+      }
+    }
+  ]
+}

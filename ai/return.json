@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "kind": "ai-goal",
+  "namespace": "std",
+  "name": "return",
+  "version": "0.1.0",
+  "task": "std:return_task@0.1.0",
+  "priority": 90,
+  "interrupt": "at_step_end",
+  "guards": [
+    {
+      "kind": "distance_above",
+      "distance": 24
+    }
+  ]
+}

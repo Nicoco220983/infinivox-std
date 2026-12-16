@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "kind": "ai-act",
+  "namespace": "std",
+  "name": "dawn_run",
+  "version": "0.1.0",
+  "effect": {
+    "kind": "locomotion",
+    "speed_scale": 1
+  },
+  "pose": "run"
+}

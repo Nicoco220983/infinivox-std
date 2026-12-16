@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "kind": "ruleset",
+  "namespace": "std",
+  "name": "overworld_rules",
+  "version": "0.1.0",
+  "scope": "game",
+  "rules": [
+    {
+      "on": [
+        "match_init"
+      ],
+      "actions": [
+        {
+          "set_phase": "day"
+        },
+        {
+          "emit": "std:time:MatchStarted"
+        },
+        {
+          "emit": "std:time:DayStarted"
+        }
+      ]
+    },
+    {
+      "on": [
+        "tick(period=600)"
+      ],
+      "actions": [
+        {
+          "set_phase": "night"
+        },
+        {
+          "emit": "std:time:NightStarted"
+        }
+      ]
+    },
+    {
+      "on": [
+        "tick(period=1200)"
+      ],
+      "actions": [
+        {
+          "set_phase": "day"
+        },
+        {
+          "emit": "std:time:DayStarted"
+        }
+      ]
+    },
+    {
+      "on": [
+        "death"
+      ],
+      "where": {
+        "victim_is_player": true
+      },
+      "actions": [
+        {
+          "emit": "std:game:PlayerDied"
+        }
+      ]
+    },
+    {
+      "on": [
+        "death"
+      ],
+      "actions": [
+        {
+          "set_score": {
+            "ref": "std:kills",
+            "delta": 1
+          }
+        }
+      ]
+    }
+  ]
+}

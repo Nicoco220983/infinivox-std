@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "kind": "ai-goal",
+  "namespace": "std",
+  "name": "passive",
+  "version": "0.1.0",
+  "task": "std:passive_task@0.1.0",
+  "priority": 0,
+  "interrupt": "never"
+}

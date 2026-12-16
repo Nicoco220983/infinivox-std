@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "kind": "ai-profile",
+  "namespace": "std",
+  "name": "passive_profile",
+  "version": "0.1.0",
+  "default_goal": "std:passive@0.1.0",
+  "goals": ["std:passive@0.1.0"]
+}

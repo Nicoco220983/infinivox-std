@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "kind": "ai-step",
+  "namespace": "std",
+  "name": "wait_step",
+  "version": "0.1.0",
+  "act": "std:idle@0.1.0",
+  "target": "home",
+  "until": { "kind": "ticks", "ticks": 20 }
+}

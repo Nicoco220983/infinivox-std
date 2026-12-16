@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "kind": "ai-act",
+  "namespace": "std",
+  "name": "idle",
+  "version": "0.1.0",
+  "effect": { "kind": "idle" },
+  "pose": "idle"
+}

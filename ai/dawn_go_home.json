@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "kind": "ai-step",
+  "namespace": "std",
+  "name": "dawn_go_home",
+  "version": "0.1.0",
+  "act": "std:dawn_walk@0.1.0",
+  "target": "home",
+  "until": {
+    "kind": "at_home",
+    "radius": {
+      "num": 1,
+      "den": 2
+    }
+  }
+}

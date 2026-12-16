@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "hooks": [
+    {
+      "handler": "grow",
+      "period": 600,
+      "slot": "on_tick",
+      "to": 7
+    },
+    {
+      "handler": "harvest",
+      "period": 0,
+      "slot": "on_touch",
+      "to": 0
+    }
+  ],
+  "kind": "voxel",
+  "mesh": {
+    "anchor": [
+      0,
+      0,
+      0
+    ],
+    "block": {
+      "alpha": false,
+      "color": "#6f8f3f",
+      "shape": "cube"
+    },
+    "footprint": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "format": 1,
+    "kind": "mesh",
+    "lane": "grid",
+    "name": "wheat",
+    "namespace": "std",
+    "occludes": 0,
+    "part_count": 1,
+    "rotation_count": 1,
+    "rotations": "none",
+    "version": "0.1.0"
+  },
+  "name": "wheat",
+  "namespace": "std",
+  "renderer": {
+    "hash": "sha256:7b4af49821e6a58a1d51d0c937cfc1c8d066003c7eb3dd207e0cf3d03c4482f8",
+    "ref": "std:catalog_voxel_template_renderer@0.1.0"
+  },
+  "schema": {
+    "flags": {
+      "lane": "grid"
+    },
+    "format": 1,
+    "kind": "voxel-schema",
+    "name": "wheat",
+    "namespace": "std",
+    "props": {
+      "hardness": {
+        "den": 1,
+        "num": 1
+      },
+      "light": 0,
+      "solid": false
+    },
+    "state_domain": 7,
+    "surface": "none",
+    "version": "0.1.0"
+  },
+  "version": "0.1.0"
+}

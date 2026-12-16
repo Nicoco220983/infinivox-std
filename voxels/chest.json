@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "hooks": [
+    {
+      "handler": "toggle",
+      "period": 0,
+      "slot": "on_touch",
+      "to": 0
+    }
+  ],
+  "kind": "voxel",
+  "mesh": {
+    "anchor": [
+      0,
+      0,
+      0
+    ],
+    "block": {
+      "alpha": false,
+      "color": "#9f6f2f",
+      "shape": "cube"
+    },
+    "footprint": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "format": 1,
+    "kind": "mesh",
+    "lane": "entity",
+    "name": "chest",
+    "namespace": "std",
+    "occludes": 63,
+    "part_count": 1,
+    "renderer": "sha256:ae37b51ffc94e01cfbf9e720b053fb6876109e215658f5ac450117bc37a4017a",
+    "rotation_count": 1,
+    "rotations": "none",
+    "version": "0.1.0"
+  },
+  "name": "chest",
+  "namespace": "std",
+  "occupancy": {
+    "kind": "entity_voxel",
+    "prefab": "std:chest_shell@0.1.0",
+    "solid": true
+  },
+  "schema": {
+    "flags": {
+      "lane": "entity"
+    },
+    "format": 1,
+    "kind": "voxel-schema",
+    "name": "chest",
+    "namespace": "std",
+    "props": {
+      "hardness": {
+        "den": 1,
+        "num": 2
+      },
+      "light": 0,
+      "solid": true
+    },
+    "state_domain": 0,
+    "surface": "solid",
+    "version": "0.1.0"
+  },
+  "version": "0.1.0"
+}

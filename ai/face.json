@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "kind": "ai-act",
+  "namespace": "std",
+  "name": "face",
+  "version": "0.1.0",
+  "effect": {
+    "kind": "face"
+  },
+  "pose": "face"
+}

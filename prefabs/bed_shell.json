@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "kind": "prefab",
+  "name": "bed_shell",
+  "namespace": "std",
+  "renderer": {
+    "hash": "sha256:456430230d5956fadff6fb0da8c75bc53395d3326f673aa62f417d0fb8f96a99",
+    "ref": "std:bed_renderer@0.1.0"
+  },
+  "traits": [],
+  "version": "0.1.0"
+}

@@ -1,0 +1,103 @@
+{
+  "caps": {
+    "acceleration": 40,
+    "can_jump": true,
+    "jump_impulse": 8,
+    "mass": 70,
+    "max_speed": 5,
+    "step_height": {
+      "den": 2,
+      "num": 1
+    },
+    "turn_speed": 10
+  },
+  "format": 1,
+  "kind": "prefab",
+  "name": "archer",
+  "namespace": "std",
+  "projectile_prefab": "std:bolt@0.1.0",
+  "renderer": {
+    "hash": "sha256:275d88091c2ef3543a9792d977d3411bea367c38097d3257b7704d28ca2c6a1b",
+    "ref": "std:archer_renderer@0.1.0"
+  },
+  "traits": [
+    {
+      "fields": {},
+      "schema": "core:transform@1.0.0"
+    },
+    {
+      "fields": {
+        "gravity_scale": 1,
+        "mode": "dynamic"
+      },
+      "schema": "core:rigid_body@1.0.0"
+    },
+    {
+      "fields": {
+        "layer": 1,
+        "sensor": false,
+        "shape": {
+          "half_extents": [
+            {
+              "den": 10,
+              "num": 3
+            },
+            {
+              "den": 10,
+              "num": 9
+            },
+            {
+              "den": 10,
+              "num": 3
+            }
+          ],
+          "kind": "box"
+        }
+      },
+      "schema": "core:collider@1.0.0"
+    },
+    {
+      "fields": {},
+      "schema": "core:controller@1.0.0"
+    },
+    {
+      "fields": {
+        "current": 100,
+        "max": 100,
+        "regen_per_second": 0
+      },
+      "schema": "core:health@1.0.0"
+    },
+    {
+      "fields": {
+        "cooldown_ticks": 12,
+        "damage": 8,
+        "delivery": "projectile",
+        "range": 20,
+        "target": "hostile",
+        "windup_ticks": 4
+      },
+      "schema": "core:attack@1.0.0"
+    },
+    {
+      "fields": {
+        "mode": "walk"
+      },
+      "schema": "core:movement@1.0.0"
+    },
+    {
+      "fields": {
+        "faction": "players",
+        "team": "players"
+      },
+      "schema": "core:team@1.0.0"
+    },
+    {
+      "fields": {
+        "text": "Player"
+      },
+      "schema": "core:name@1.0.0"
+    }
+  ],
+  "version": "0.1.0"
+}

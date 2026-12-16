@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "kind": "item",
+  "namespace": "std",
+  "name": "fiber",
+  "version": "0.1.0",
+  "display": { "label": "Fern Fiber", "color": "#6f9f4f" },
+  "max_stack": 64,
+  "ground_prefab": "std:ground_item@0.1.0",
+  "drops": [
+    { "from": "std:fern@0.1.0", "kind": "voxel", "count": 1 }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "kind": "ai-task",
+  "namespace": "std",
+  "name": "patrol_task",
+  "version": "0.1.0",
+  "steps": [
+    {
+      "step": "std:patrol_step@0.1.0",
+      "on_end": "repeat"
+    }
+  ],
+  "on_fail": "restart"
+}

@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "kind": "prefab",
+  "namespace": "std",
+  "name": "rabbit_spawner_shell",
+  "version": "0.1.0",
+  "traits": []
+}

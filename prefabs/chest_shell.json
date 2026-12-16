@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "kind": "prefab",
+  "name": "chest_shell",
+  "namespace": "std",
+  "renderer": {
+    "hash": "sha256:201905b35ad4fff4dd26cbe8ecb362154534886247f1c25661672bb42646ba00",
+    "ref": "std:chest_renderer@0.1.0"
+  },
+  "traits": [
+    {
+      "fields": {},
+      "schema": "core:inventory@1.0.0"
+    }
+  ],
+  "version": "0.1.0"
+}

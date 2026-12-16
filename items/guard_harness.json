@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "kind": "item",
+  "namespace": "std",
+  "name": "guard_harness",
+  "version": "0.1.0",
+  "display": { "label": "Guard Harness", "color": "#8a6b4a" },
+  "max_stack": 1,
+  "equip": {
+    "mount": "guard",
+    "modifiers": { "mitigation": { "num": 1, "den": 5 } }
+  }
+}

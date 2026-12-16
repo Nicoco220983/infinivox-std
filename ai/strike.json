@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "kind": "ai-step",
+  "namespace": "std",
+  "name": "strike",
+  "version": "0.1.0",
+  "act": "std:attack@0.1.0",
+  "target": "current_target",
+  "until": {
+    "kind": "attack_done"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "hooks": [],
+  "kind": "voxel",
+  "mesh": {
+    "anchor": [
+      0,
+      0,
+      0
+    ],
+    "block": {
+      "alpha": false,
+      "color": "#6f3f8f",
+      "shape": "cube"
+    },
+    "footprint": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "format": 1,
+    "kind": "mesh",
+    "lane": "entity",
+    "name": "catalog_wolf_spawner",
+    "namespace": "std",
+    "occludes": 0,
+    "part_count": 1,
+    "renderer": "sha256:31c5ba2acecc21cca997ea42014aa33864783034ea8b87af611b3f1f7d54e498",
+    "rotation_count": 1,
+    "rotations": "none",
+    "version": "0.1.0"
+  },
+  "name": "catalog_wolf_spawner",
+  "namespace": "std",
+  "occupancy": {
+    "kind": "entity_voxel",
+    "prefab": "std:catalog_wolf_spawner_shell@0.1.0",
+    "solid": false
+  },
+  "schema": {
+    "flags": {
+      "lane": "entity"
+    },
+    "format": 1,
+    "kind": "voxel-schema",
+    "name": "catalog_wolf_spawner",
+    "namespace": "std",
+    "props": {
+      "hardness": {
+        "den": 1,
+        "num": 1
+      },
+      "light": 0,
+      "solid": false
+    },
+    "state_domain": 0,
+    "surface": "none",
+    "version": "0.1.0"
+  },
+  "spawner": {
+    "attempts": 1,
+    "event_gate": "none",
+    "lifetime": "chunk_scoped",
+    "max_alive": 1,
+    "max_spawns": 1,
+    "phase_gate": "none",
+    "prefab": "std:wolf_entity@0.1.0",
+    "radius": 0,
+    "respawn_period": 0
+  },
+  "version": "0.1.0"
+}

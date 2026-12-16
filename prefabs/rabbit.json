@@ -1,0 +1,88 @@
+{
+  "ai_profile": "std:passive_profile@0.1.0",
+  "caps": {
+    "acceleration": 30,
+    "can_jump": true,
+    "jump_impulse": 3,
+    "mass": 8,
+    "max_speed": 4,
+    "step_height": {
+      "den": 2,
+      "num": 1
+    },
+    "turn_speed": 12
+  },
+  "format": 1,
+  "kind": "prefab",
+  "name": "rabbit",
+  "namespace": "std",
+  "renderer": {
+    "hash": "sha256:79df8fc5e8b84f5977d1cf04c779a27935ff046869eb844b4c0f14d3dd3c21b4",
+    "ref": "std:rabbit_renderer@0.1.0"
+  },
+  "traits": [
+    {
+      "fields": {},
+      "schema": "core:transform@1.0.0"
+    },
+    {
+      "fields": {
+        "gravity_scale": 1,
+        "mode": "dynamic"
+      },
+      "schema": "core:rigid_body@1.0.0"
+    },
+    {
+      "fields": {
+        "layer": 1,
+        "sensor": false,
+        "shape": {
+          "half_extents": [
+            {
+              "den": 5,
+              "num": 1
+            },
+            {
+              "den": 5,
+              "num": 1
+            },
+            {
+              "den": 5,
+              "num": 1
+            }
+          ],
+          "kind": "box"
+        }
+      },
+      "schema": "core:collider@1.0.0"
+    },
+    {
+      "fields": {
+        "current": 12,
+        "max": 12,
+        "regen_per_second": 0
+      },
+      "schema": "core:health@1.0.0"
+    },
+    {
+      "fields": {
+        "act": 0
+      },
+      "schema": "core:ai@1.0.0"
+    },
+    {
+      "fields": {
+        "mode": "walk"
+      },
+      "schema": "core:movement@1.0.0"
+    },
+    {
+      "fields": {
+        "faction": "neutral",
+        "team": "neutral"
+      },
+      "schema": "core:team@1.0.0"
+    }
+  ],
+  "version": "0.1.0"
+}

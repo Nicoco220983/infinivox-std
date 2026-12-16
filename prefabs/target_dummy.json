@@ -1,0 +1,82 @@
+{
+  "ai_profile": "std:dummy_ai@0.1.0",
+  "caps": {
+    "acceleration": 0,
+    "can_jump": false,
+    "jump_impulse": 0,
+    "mass": 100,
+    "max_speed": 0,
+    "step_height": 0,
+    "turn_speed": 0
+  },
+  "format": 1,
+  "kind": "prefab",
+  "name": "target_dummy",
+  "namespace": "std",
+  "renderer": {
+    "hash": "sha256:431e1286d891ab55f29d0fcd6974a833e2e1a1bf74cd48bbb6d2baf2ddc05a88",
+    "ref": "std:dummy_renderer@0.1.0"
+  },
+  "traits": [
+    {
+      "fields": {},
+      "schema": "core:transform@1.0.0"
+    },
+    {
+      "fields": {
+        "gravity_scale": 0,
+        "mode": "static"
+      },
+      "schema": "core:rigid_body@1.0.0"
+    },
+    {
+      "fields": {
+        "layer": 1,
+        "sensor": false,
+        "shape": {
+          "half_extents": [
+            {
+              "den": 2,
+              "num": 1
+            },
+            1,
+            {
+              "den": 2,
+              "num": 1
+            }
+          ],
+          "kind": "box"
+        }
+      },
+      "schema": "core:collider@1.0.0"
+    },
+    {
+      "fields": {
+        "current": 100,
+        "max": 100,
+        "regen_per_second": 0
+      },
+      "schema": "core:health@1.0.0"
+    },
+    {
+      "fields": {
+        "act": 0
+      },
+      "schema": "core:ai@1.0.0"
+    },
+    {
+      "fields": {
+        "faction": "monsters",
+        "team": "monsters"
+      },
+      "schema": "core:team@1.0.0"
+    },
+    {
+      "fields": {
+        "text": "Training Dummy"
+      },
+      "schema": "core:name@1.0.0"
+    }
+  ],
+  "version": "0.1.0"
+}

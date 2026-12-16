@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "kind": "ai-profile",
+  "namespace": "std",
+  "name": "dawn_wolf_ai",
+  "version": "0.1.0",
+  "default_goal": "std:dawn_wander@0.1.0",
+  "goals": [
+    "std:dawn_hostile@0.1.0",
+    "std:dawn_return@0.1.0",
+    "std:dawn_wander@0.1.0"
+  ],
+  "think_interval_ticks": 10,
+  "aggro_radius": 16,
+  "leash_radius": 24
+}

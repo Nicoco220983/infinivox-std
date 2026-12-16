@@ -1,0 +1,108 @@
+{
+  "ai_profile": "std:wolf_ai@0.1.0",
+  "caps": {
+    "acceleration": 40,
+    "can_jump": true,
+    "jump_impulse": 4,
+    "mass": 40,
+    "max_speed": 6,
+    "step_height": {
+      "den": 2,
+      "num": 1
+    },
+    "turn_speed": 10
+  },
+  "format": 1,
+  "kind": "prefab",
+  "name": "wolf_entity",
+  "namespace": "std",
+  "renderer": {
+    "hash": "sha256:6afaabae9419bbf8bc86c0e1e377501ed2a7bbce66a7e5ac66bb1e3351728d6d",
+    "ref": "std:wolf_renderer@0.1.0"
+  },
+  "traits": [
+    {
+      "fields": {},
+      "schema": "core:transform@1.0.0"
+    },
+    {
+      "fields": {
+        "gravity_scale": 1,
+        "mode": "dynamic"
+      },
+      "schema": "core:rigid_body@1.0.0"
+    },
+    {
+      "fields": {
+        "layer": 1,
+        "sensor": false,
+        "shape": {
+          "half_extents": [
+            {
+              "den": 5,
+              "num": 2
+            },
+            {
+              "den": 5,
+              "num": 3
+            },
+            {
+              "den": 5,
+              "num": 2
+            }
+          ],
+          "kind": "box"
+        }
+      },
+      "schema": "core:collider@1.0.0"
+    },
+    {
+      "fields": {
+        "current": 45,
+        "max": 45,
+        "regen_per_second": 0
+      },
+      "schema": "core:health@1.0.0"
+    },
+    {
+      "fields": {
+        "cooldown_ticks": 20,
+        "damage": 8,
+        "delivery": "melee",
+        "range": {
+          "den": 2,
+          "num": 3
+        },
+        "target": "hostile",
+        "windup_ticks": 4
+      },
+      "schema": "core:attack@1.0.0"
+    },
+    {
+      "fields": {
+        "act": 0
+      },
+      "schema": "core:ai@1.0.0"
+    },
+    {
+      "fields": {
+        "mode": "walk"
+      },
+      "schema": "core:movement@1.0.0"
+    },
+    {
+      "fields": {
+        "faction": "monsters",
+        "team": "monsters"
+      },
+      "schema": "core:team@1.0.0"
+    },
+    {
+      "fields": {
+        "text": "Wolf"
+      },
+      "schema": "core:name@1.0.0"
+    }
+  ],
+  "version": "0.1.0"
+}

@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "kind": "ai-step",
+  "namespace": "std",
+  "name": "dawn_patrol_step",
+  "version": "0.1.0",
+  "act": "std:dawn_walk@0.1.0",
+  "target": "home",
+  "until": {
+    "kind": "ticks",
+    "ticks": 40
+  }
+}

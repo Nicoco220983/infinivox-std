@@ -1,0 +1,122 @@
+{
+  "body": {
+    "eye_mm": [0, 1600, 0],
+    "view": { "pivot_mm": [0, 1600, 0], "distance_mm": 7000 },
+    "reach_mm": [0, 1600, 0],
+    "mounts": [
+      { "tag": "edge", "attachment": "hand_r" },
+      { "tag": "guard", "attachment": "chest" }
+    ]
+  },
+  "caps": {
+    "acceleration": 40,
+    "can_jump": true,
+    "jump_impulse": 8,
+    "mass": 70,
+    "max_speed": 5,
+    "step_height": {
+      "den": 2,
+      "num": 1
+    },
+    "turn_speed": 10
+  },
+  "format": 1,
+  "kind": "prefab",
+  "name": "player",
+  "namespace": "std",
+  "renderer": {
+    "hash": "sha256:63261bb9efa57b23c9269dbeb17385f95a769b59fedd25e6b1b48c43ba74f815",
+    "ref": "std:player_renderer@0.1.0"
+  },
+  "traits": [
+    {
+      "fields": {},
+      "schema": "core:transform@1.0.0"
+    },
+    {
+      "fields": {
+        "gravity_scale": 1,
+        "mode": "dynamic"
+      },
+      "schema": "core:rigid_body@1.0.0"
+    },
+    {
+      "fields": {
+        "layer": 1,
+        "sensor": false,
+        "shape": {
+          "half_extents": [
+            {
+              "den": 10,
+              "num": 3
+            },
+            {
+              "den": 10,
+              "num": 9
+            },
+            {
+              "den": 10,
+              "num": 3
+            }
+          ],
+          "kind": "box"
+        }
+      },
+      "schema": "core:collider@1.0.0"
+    },
+    {
+      "fields": {},
+      "schema": "core:controller@1.0.0"
+    },
+    {
+      "fields": {
+        "current": 100,
+        "max": 100,
+        "regen_per_second": 0
+      },
+      "schema": "core:health@1.0.0"
+    },
+    {
+      "fields": {
+        "cooldown_ticks": 12,
+        "damage": 10,
+        "delivery": "melee",
+        "range": {
+          "den": 2,
+          "num": 5
+        },
+        "target": "hostile",
+        "windup_ticks": 4
+      },
+      "schema": "core:attack@1.0.0"
+    },
+    {
+      "fields": {
+        "mode": "walk"
+      },
+      "schema": "core:movement@1.0.0"
+    },
+    {
+      "fields": {
+        "faction": "players",
+        "team": "players"
+      },
+      "schema": "core:team@1.0.0"
+    },
+    {
+      "fields": {
+        "text": "Player"
+      },
+      "schema": "core:name@1.0.0"
+    },
+    {
+      "fields": {},
+      "schema": "core:inventory@1.0.0"
+    },
+    {
+      "fields": {},
+      "schema": "core:equipment@1.0.0"
+    }
+  ],
+  "version": "0.1.0"
+}
