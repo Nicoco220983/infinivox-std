@@ -43,7 +43,10 @@ stop and raise it rather than encoding an ad-hoc shape.
 - Use the `std` namespace unless a namespace split is explicitly agreed.
   References use versioned refs such as `std:wolf@0.1.0`.
 - Lane A voxels are data-only `voxel_def`-style declarations; Lane B voxels and
-  entity-voxels compose existing `core:` traits plus prefabs. Do not turn a
+  entity-voxels compose existing `core:` traits plus prefabs. A Lane A template
+  may vary its presentation per cell with deterministic weighted detail variants
+  (`variants`/`weightBps`, see `../infinivox-core/docs/VOXEL_API.md` §3.4); this
+  remains presentation-only with no per-cell renderer call. Do not turn a
   content need into a new engine trait or runtime module.
 - Follow closed core catalogs: surface profiles, hook slots, mesh modes and
   built-in `core:` schemas are engine-owned. Prefer composition and existing
