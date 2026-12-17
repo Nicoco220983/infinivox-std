@@ -56,10 +56,11 @@
             b *= 0.52;
           }
         } else if (mode === 4) {
-          if (y < 5) {
-            r = 0.31 + 0.05 * n;
-            g = 0.5 + 0.08 * n;
-            b = 0.22 + 0.04 * n;
+          const edge = size - 4 - (hash(x, 3, 29) % 3);
+          if (y >= edge || (y === edge - 1 && hash(x, 9, 41) % 4 === 0)) {
+            r = 0.29 + 0.05 * n;
+            g = 0.48 + 0.08 * n;
+            b = 0.20 + 0.04 * n;
           }
         } else if (mode === 5) {
           if (hash(x * 2, y * 5, 53) % 19 === 0) {
@@ -115,23 +116,60 @@
       map: texture(THREE, key, mode, base, accent, strength),
     }, options || {}));
 
-  const blade = (THREE, height, width, angle, radius, material, y) => {
+  const blade = (THREE, height, width, angle, radius, material, y, lean) => {
     const geometry = new THREE.BufferGeometry();
-    geometry.setAttribute("position", new THREE.Float32BufferAttribute([
-      -width, 0, 0,
-      width, 0, 0,
-      0, height, 0,
-    ], 3));
-    geometry.setAttribute("uv", new THREE.Float32BufferAttribute([
-      0.2, 0.1,
-      0.8, 0.1,
-      0.5, 0.9,
-    ], 2));
+    const positions = [];
+    const uvs = [];
+    const colors = [];
+    const levels = [0, 0.38, 0.72, 1];
+    const shades = [0.7, 0.82, 0.93, 1];
+    const bend = lean === undefined ? 0.16 : lean;
+    const points = [];
+    for (let index = 0; index < levels.length; index += 1) {
+      const t = levels[index];
+      const cx = bend * height * t * t;
+      const cz = bend * 0.35 * height * t * t;
+      const half = width * Math.pow(1 - t, 0.75);
+      const py = t * height;
+      points.push([
+        [cx - half, py, cz],
+        [cx + half, py, cz],
+      ]);
+    }
+    const push = (point, u, v, shade) => {
+      positions.push(point[0], point[1], point[2]);
+      uvs.push(u, v);
+      colors.push(shade, shade, shade);
+    };
+    for (let index = 0; index < levels.length - 1; index += 1) {
+      const lower = points[index];
+      const upper = points[index + 1];
+      const v0 = 0.05 + levels[index] * 0.9;
+      const v1 = 0.05 + levels[index + 1] * 0.9;
+      const s0 = shades[index];
+      const s1 = shades[index + 1];
+      if (index === levels.length - 2) {
+        push(lower[0], 0.15, v0, s0);
+        push(upper[0], 0.5, v1, s1);
+        push(lower[1], 0.85, v0, s0);
+      } else {
+        push(lower[0], 0.12, v0, s0);
+        push(upper[0], 0.18, v1, s1);
+        push(lower[1], 0.88, v0, s0);
+
+        push(lower[1], 0.88, v0, s0);
+        push(upper[0], 0.18, v1, s1);
+        push(upper[1], 0.82, v1, s1);
+      }
+    }
+    geometry.setAttribute("position", new THREE.Float32BufferAttribute(positions, 3));
+    geometry.setAttribute("uv", new THREE.Float32BufferAttribute(uvs, 2));
+    geometry.setAttribute("color", new THREE.Float32BufferAttribute(colors, 3));
     geometry.computeVertexNormals();
     const mesh = new THREE.Mesh(geometry, material);
     mesh.position.set(
       0.5 + Math.cos(angle) * radius,
-      y === undefined ? 0.02 : y,
+      y === undefined ? 0 : y,
       0.5 + Math.sin(angle) * radius,
     );
     mesh.rotation.y = angle;
@@ -141,10 +179,13 @@
   const blades = (THREE, count, height, spread, material, y) => {
     const group = new THREE.Group();
     for (let index = 0; index < count; index += 1) {
-      const angle = (index / count) * Math.PI * 2 + index * 0.37;
-      const radius = spread * (0.3 + 0.7 * ((index * 37) % 11) / 10);
-      const width = 0.035 + 0.025 * ((index * 13) % 7) / 6;
-      group.add(blade(THREE, height * (0.65 + 0.35 * ((index * 17) % 13) / 12), width, angle, radius, material, y));
+      const angle = (index / count) * Math.PI * 2 + ((index * 7) % 5) * 0.31;
+      const radius = spread * (0.15 + 0.85 * ((index * 37) % 11) / 10);
+      const width = (0.03 + 0.022 * ((index * 13) % 7) / 6) *
+        (0.85 + 0.3 * ((index * 5) % 3) / 2);
+      const taper = 0.62 + 0.45 * ((index * 17) % 13) / 12;
+      const lean = (((index * 11) % 9) - 4) / 18;
+      group.add(blade(THREE, height * taper, width, angle, radius, material, y, lean));
     }
     return group;
   };
@@ -181,10 +222,13 @@
       base.add(box(THREE, dirt));
     } else if (name === "grass_block") {
       dirt = textured(THREE, "dirt", 1, "#6b4f2a", "#3d2b18", 0.5);
-      grass = textured(THREE, "grass", 2, block.color || "#4f8f3f", "#2e6b2a", 0.55, {
+      grass = textured(THREE, "grass", 2, block.color || "#4f8f3f", "#2e6b2a", 0.55);
+      grassSide = textured(THREE, "grass_side", 4, "#6b4f2a", "#3d2b18", 0.5);
+      green = material(THREE, "grass_blade", {
+        color: 0x9ccf6a,
         side: THREE.DoubleSide,
+        vertexColors: true,
       });
-      grassSide = textured(THREE, "grass_side", 4, "#4f8f3f", "#6b4f2a", 0.45);
       const mesh = new THREE.Mesh(
         new THREE.BoxGeometry(1, 1, 1),
         [grassSide, grassSide, grass, dirt, grassSide, grassSide],
@@ -192,15 +236,22 @@
       mesh.position.set(0.5, 0.5, 0.5);
       base.add(mesh);
       detail.push({
-        object: blades(THREE, 8, 0.36, 0.32, grass, 1.0),
-        weightBps: 2000,
+        variants: [
+          { object: blades(THREE, 9, 0.32, 0.34, green, 1.0), weightBps: 900 },
+          { object: blades(THREE, 5, 0.24, 0.28, green, 1.0), weightBps: 600 },
+          { object: blades(THREE, 12, 0.4, 0.38, green, 1.0), weightBps: 500 },
+          { object: null, weightBps: 8000 },
+        ],
         maxDistanceChunks: 2,
         cullFaces: 8,
         variation: "cell",
       });
       detail.push({
-        object: blades(THREE, 3, 0.24, 0.24, grass, 1.0),
-        weightBps: 2000,
+        variants: [
+          { object: blades(THREE, 4, 0.22, 0.26, green, 1.0), weightBps: 800 },
+          { object: blades(THREE, 2, 0.18, 0.2, green, 1.0), weightBps: 400 },
+          { object: null, weightBps: 8800 },
+        ],
         maxDistanceChunks: 4,
         cullFaces: 8,
         variation: "cell",
@@ -250,13 +301,38 @@
       }
       detail.push({ object: shards, maxDistanceChunks: 3, cullFaces: 0, variation: "cell" });
     } else if (name === "tall_grass") {
-      green = material(THREE, "grass_blade", { color: 0x6fa84a, side: THREE.DoubleSide });
-      detail.push({ object: blades(THREE, 8, 0.4, 0.34, green), maxDistanceChunks: 2, cullFaces: 8, variation: "cell" });
-      detail.push({ object: blades(THREE, 3, 0.28, 0.26, green), maxDistanceChunks: 4, cullFaces: 8, variation: "cell" });
+      green = material(THREE, "grass_blade", {
+        color: 0x9ccf6a,
+        side: THREE.DoubleSide,
+        vertexColors: true,
+      });
+      detail.push({
+        variants: [
+          { object: blades(THREE, 14, 0.58, 0.34, green), weightBps: 4000 },
+          { object: blades(THREE, 10, 0.7, 0.28, green), weightBps: 3500 },
+          { object: blades(THREE, 17, 0.5, 0.38, green), weightBps: 2500 },
+        ],
+        maxDistanceChunks: 2,
+        cullFaces: 8,
+        variation: "cell",
+      });
+      detail.push({
+        variants: [
+          { object: blades(THREE, 6, 0.42, 0.3, green), weightBps: 5500 },
+          { object: blades(THREE, 5, 0.36, 0.24, green), weightBps: 4500 },
+        ],
+        maxDistanceChunks: 4,
+        cullFaces: 8,
+        variation: "cell",
+      });
     } else if (name === "wheat") {
       const maturity = state / 7;
       const height = 0.2 + 0.58 * maturity;
-      green = material(THREE, "wheat_stem", { color: 0x7f9f3f, side: THREE.DoubleSide });
+      green = material(THREE, "wheat_stem", {
+        color: 0x9dbf58,
+        side: THREE.DoubleSide,
+        vertexColors: true,
+      });
       gold = material(THREE, "wheat_grain", { color: 0xd7b45a, side: THREE.DoubleSide });
       const band = new THREE.Group();
       band.add(blades(THREE, 6, height, 0.18, green));
@@ -268,7 +344,11 @@
       detail.push({ object: band, maxDistanceChunks: 3, cullFaces: 8, variation: "cell" });
       detail.push({ object: blades(THREE, 3, height * 0.8, 0.16, green), maxDistanceChunks: 5, cullFaces: 8, variation: "cell" });
     } else if (name === "fern") {
-      green = material(THREE, "fern", { color: 0x3f8f5f, side: THREE.DoubleSide });
+      green = material(THREE, "fern", {
+        color: 0x5fb87c,
+        side: THREE.DoubleSide,
+        vertexColors: true,
+      });
       const band = new THREE.Group();
       band.add(blades(THREE, 7, 0.34 + state * 0.03, 0.3, green));
       detail.push({ object: band, maxDistanceChunks: 2, cullFaces: 8, variation: "cell" });

@@ -34,7 +34,7 @@
   "name": "grass_block",
   "namespace": "std",
   "renderer": {
-    "hash": "sha256:1474a9c7c12ba6827b661d0a6856db1266198311724e316171e8fba08bb804df",
+    "hash": "sha256:384d2d1a2738cfc22da5e431a2f51f1ac86792de8fe6df01a6702933643b681e",
     "ref": "std:catalog_voxel_template_renderer@0.1.0"
   },
   "schema": {
