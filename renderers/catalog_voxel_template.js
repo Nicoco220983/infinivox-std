@@ -237,24 +237,22 @@
       base.add(mesh);
       detail.push({
         variants: [
-          { object: blades(THREE, 9, 0.32, 0.34, green, 1.0), weightBps: 900 },
-          { object: blades(THREE, 5, 0.24, 0.28, green, 1.0), weightBps: 600 },
-          { object: blades(THREE, 12, 0.4, 0.38, green, 1.0), weightBps: 500 },
-          { object: null, weightBps: 8000 },
+          { object: blades(THREE, 9, 0.32, 0.34, green, 1.0), weightBps: 900, variation: { yaw: 4, mirror: true } },
+          { object: blades(THREE, 5, 0.24, 0.28, green, 1.0), weightBps: 600, variation: { yaw: 4, mirror: true } },
+          { object: blades(THREE, 12, 0.4, 0.38, green, 1.0), weightBps: 500, variation: { yaw: 4, mirror: true } },
+          { object: null, weightBps: 8000, variation: { yaw: 4, mirror: true } },
         ],
         maxDistanceChunks: 2,
         cullFaces: 8,
-        variation: "cell",
       });
       detail.push({
         variants: [
-          { object: blades(THREE, 4, 0.22, 0.26, green, 1.0), weightBps: 800 },
-          { object: blades(THREE, 2, 0.18, 0.2, green, 1.0), weightBps: 400 },
-          { object: null, weightBps: 8800 },
+          { object: blades(THREE, 4, 0.22, 0.26, green, 1.0), weightBps: 800, variation: { yaw: 4, mirror: true } },
+          { object: blades(THREE, 2, 0.18, 0.2, green, 1.0), weightBps: 400, variation: { yaw: 4, mirror: true } },
+          { object: null, weightBps: 8800, variation: { yaw: 4, mirror: true } },
         ],
         maxDistanceChunks: 4,
         cullFaces: 8,
-        variation: "cell",
       });
     } else if (name === "ice") {
       ice = textured(THREE, "ice", 5, block.color || "#a8e0ff", "#4d8fbf", 0.22, {
@@ -299,7 +297,7 @@
         mesh.rotation.z = (index % 2 === 0 ? -1 : 1) * 0.22;
         shards.add(mesh);
       }
-      detail.push({ object: shards, maxDistanceChunks: 3, cullFaces: 0, variation: "cell" });
+      detail.push({ object: shards, maxDistanceChunks: 3, cullFaces: 0, variation: { yaw: 4, mirror: true } });
     } else if (name === "tall_grass") {
       green = material(THREE, "grass_blade", {
         color: 0x9ccf6a,
@@ -308,22 +306,20 @@
       });
       detail.push({
         variants: [
-          { object: blades(THREE, 14, 0.58, 0.34, green), weightBps: 4000 },
-          { object: blades(THREE, 10, 0.7, 0.28, green), weightBps: 3500 },
-          { object: blades(THREE, 17, 0.5, 0.38, green), weightBps: 2500 },
+          { object: blades(THREE, 14, 0.58, 0.34, green), weightBps: 4000, variation: { yaw: 4, mirror: true } },
+          { object: blades(THREE, 10, 0.7, 0.28, green), weightBps: 3500, variation: { yaw: 4, mirror: true } },
+          { object: blades(THREE, 17, 0.5, 0.38, green), weightBps: 2500, variation: { yaw: 4, mirror: true } },
         ],
         maxDistanceChunks: 2,
         cullFaces: 8,
-        variation: "cell",
       });
       detail.push({
         variants: [
-          { object: blades(THREE, 6, 0.42, 0.3, green), weightBps: 5500 },
-          { object: blades(THREE, 5, 0.36, 0.24, green), weightBps: 4500 },
+          { object: blades(THREE, 6, 0.42, 0.3, green), weightBps: 5500, variation: { yaw: 4, mirror: true } },
+          { object: blades(THREE, 5, 0.36, 0.24, green), weightBps: 4500, variation: { yaw: 4, mirror: true } },
         ],
         maxDistanceChunks: 4,
         cullFaces: 8,
-        variation: "cell",
       });
     } else if (name === "wheat") {
       const maturity = state / 7;
@@ -341,8 +337,8 @@
         head.position.set(0.36 + index * 0.14, height + 0.1, 0.42 + (index % 2) * 0.12);
         band.add(head);
       }
-      detail.push({ object: band, maxDistanceChunks: 3, cullFaces: 8, variation: "cell" });
-      detail.push({ object: blades(THREE, 3, height * 0.8, 0.16, green), maxDistanceChunks: 5, cullFaces: 8, variation: "cell" });
+      detail.push({ object: band, maxDistanceChunks: 3, cullFaces: 8, variation: { yaw: 4, mirror: true } });
+      detail.push({ object: blades(THREE, 3, height * 0.8, 0.16, green), maxDistanceChunks: 5, cullFaces: 8, variation: { yaw: 4, mirror: true } });
     } else if (name === "fern") {
       green = material(THREE, "fern", {
         color: 0x5fb87c,
@@ -351,8 +347,8 @@
       });
       const band = new THREE.Group();
       band.add(blades(THREE, 7, 0.34 + state * 0.03, 0.3, green));
-      detail.push({ object: band, maxDistanceChunks: 2, cullFaces: 8, variation: "cell" });
-      detail.push({ object: blades(THREE, 3, 0.24, 0.24, green), maxDistanceChunks: 4, cullFaces: 8, variation: "cell" });
+      detail.push({ object: band, maxDistanceChunks: 2, cullFaces: 8, variation: { yaw: 4, mirror: true } });
+      detail.push({ object: blades(THREE, 3, 0.24, 0.24, green), maxDistanceChunks: 4, cullFaces: 8, variation: { yaw: 4, mirror: true } });
     } else {
       const fallback = textured(THREE, "fallback", 0, block.color || "#808080", "#505050", 0.25);
       base.add(box(THREE, fallback));

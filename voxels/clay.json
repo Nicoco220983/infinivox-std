@@ -42,7 +42,7 @@
   "name": "clay",
   "namespace": "std",
   "renderer": {
-    "hash": "sha256:384d2d1a2738cfc22da5e431a2f51f1ac86792de8fe6df01a6702933643b681e",
+    "hash": "sha256:3c68fa9d8d12361f7ec5c7b2c4a4c318ad2bcb4430704d9b4ac65d275245e41a",
     "ref": "std:catalog_voxel_template_renderer@0.1.0"
   },
   "schema": {
