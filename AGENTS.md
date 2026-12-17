@@ -20,6 +20,9 @@ Read the owning contract before inventing or changing artifact shape:
   manifest/lockfile format.
 - `../infinivox-core/docs/AUTHORING.md` — authoring CLI (`validate`, `lock`,
   `check`), projects and trust rules.
+- `../infinivox-core/docs/AUTHORING_GUIDANCE.md` and
+  `../infinivox-core/docs/authoring/` — the SDK-owned task router, universal
+  workflow and one-page playbooks.
 - `../infinivox-core/docs/VOXEL_API.md`, `CORE_TRAITS.md`, `API_CONTRACT.md`,
   `CONTENT_LOADING.md` and `SHARED_STATE.md` — engine contracts content names.
 - `../infinivox-core/docs/STD_VOXELS.md`, `STD_ENTITIES.md`,
@@ -30,6 +33,26 @@ Read the owning contract before inventing or changing artifact shape:
 Do not duplicate contract rules into individual artifacts or add a second format
 in this repository. If a needed schema or field is not in the core contracts,
 stop and raise it rather than encoding an ad-hoc shape.
+
+## Task router
+
+Authoring guidance is an SDK-owned deliverable in the sibling core checkout
+(`../infinivox-core/docs/authoring/`; it moves to `infinivox-sdk` when that
+repository splits). Start with `../infinivox-core/docs/authoring/workflow.md`,
+then load only the one playbook for the task:
+
+- Lane A grid voxels: `../infinivox-core/docs/authoring/playbooks/voxels-lane-a.md`
+- Lane B shells/entity-voxels/structures: `../infinivox-core/docs/authoring/playbooks/lane-b-structures.md`
+- Regions/worldgen: `../infinivox-core/docs/authoring/playbooks/worldgen-regions.md`
+- Prefabs/entities: `../infinivox-core/docs/authoring/playbooks/prefabs-entities.md`
+- Renderers/bodies/anchors/animation: `../infinivox-core/docs/authoring/playbooks/renderers-anchors-animation.md`
+- Items/rules/AI: `../infinivox-core/docs/authoring/playbooks/items-rules-ai.md`
+
+When a playbook is not enough, use
+`../infinivox-core/docs/authoring/contracts.md` and then the named owning
+contract section. The architecture and extraction boundary are recorded in
+`../infinivox-core/docs/AUTHORING_GUIDANCE.md`; the preview harness still comes
+from a core checkout and is a recorded gap.
 
 ## Content rules
 
