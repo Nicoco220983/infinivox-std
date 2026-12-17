@@ -17,7 +17,7 @@
   "name": "wolf_entity",
   "namespace": "std",
   "renderer": {
-    "hash": "sha256:b7968845ac22c1785a6080d9739b052f4a58107b58225ace11ad0c0114e53a9a",
+    "hash": "sha256:40f267b16db81a3f3b5a5d5a9d2e6433cc2bd666d12e6c4b7c54a68cae22c147",
     "ref": "std:wolf_renderer@0.1.0"
   },
   "traits": [

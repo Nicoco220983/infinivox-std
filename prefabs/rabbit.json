@@ -17,7 +17,7 @@
   "name": "rabbit",
   "namespace": "std",
   "renderer": {
-    "hash": "sha256:79df8fc5e8b84f5977d1cf04c779a27935ff046869eb844b4c0f14d3dd3c21b4",
+    "hash": "sha256:95581e8cd54820ab6dbdb329d1ab07ee5b9b3c0dac93e27e3a97737a441b5282",
     "ref": "std:rabbit_renderer@0.1.0"
   },
   "traits": [

@@ -17,7 +17,7 @@
   "namespace": "std",
   "projectile_prefab": "std:bolt@0.1.0",
   "renderer": {
-    "hash": "sha256:275d88091c2ef3543a9792d977d3411bea367c38097d3257b7704d28ca2c6a1b",
+    "hash": "sha256:da676d269881693494d1866f64e41122e8b4344b465496ba4487a5dfb84b3d55",
     "ref": "std:archer_renderer@0.1.0"
   },
   "traits": [

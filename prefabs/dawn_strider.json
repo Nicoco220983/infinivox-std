@@ -24,6 +24,10 @@
   "kind": "prefab",
   "name": "dawn_strider",
   "namespace": "std",
+  "renderer": {
+    "hash": "sha256:36394108ace25f48e5136b4984a941d8a2f9ac47202dfbf2746001bb9ebd130b",
+    "ref": "std:strider_renderer@0.1.0"
+  },
   "traits": [
     {
       "fields": {},
