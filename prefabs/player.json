@@ -25,7 +25,7 @@
   "name": "player",
   "namespace": "std",
   "renderer": {
-    "hash": "sha256:63261bb9efa57b23c9269dbeb17385f95a769b59fedd25e6b1b48c43ba74f815",
+    "hash": "sha256:ed0ee8567859237df5177496ed5e0570a850f1ee89562b0c3a5b36614043b924",
     "ref": "std:player_renderer@0.1.0"
   },
   "traits": [
